@@ -1,7 +1,7 @@
 module Main exposing (main)
 
 import Browser
-import Html exposing (Html, div, h1, text)
+import Html exposing (div, h1, text)
 import Html.Attributes exposing (class)
 
 
