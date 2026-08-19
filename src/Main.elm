@@ -6,7 +6,7 @@ import Html.Attributes exposing (class)
 
 
 type alias Flags =
-    String
+    { initialMessage : String }
 
 
 type alias Model =
@@ -28,8 +28,8 @@ main =
 
 
 init : Flags -> ( Model, Cmd Msg )
-init _ =
-    ( { message = "Hello" }, Cmd.none )
+init flags =
+    ( { message = flags.initialMessage }, Cmd.none )
 
 
 update : Msg -> Model -> ( Model, Cmd Msg )
